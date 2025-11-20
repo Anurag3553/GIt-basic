@@ -1,2 +1,3 @@
 # GIt-basic
-This is for understanding
+This is for understandin
+thid is for understanding about git.
